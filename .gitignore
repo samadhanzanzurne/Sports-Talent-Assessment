@@ -1,0 +1,53 @@
+# ──────────────────────────────────
+# Python / Backend
+# ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+
+# Virtual environment
+backend/venv/
+backend/env/
+venv/
+env/
+
+# Environment secrets — NEVER upload .env
+backend/.env
+
+# ML model (large binary, regenerate with train.py)
+backend/ml/model.pkl
+
+# MediaPipe downloaded model
+backend/ml/pose_landmarker_lite.task
+backend/services/pose_landmarker_lite.task
+
+# Temp video files
+*.webm
+*.mp4
+*.tmp
+
+# ──────────────────────────────────
+# Node / Frontend
+# ──────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/bg_image.jpg
+
+# ──────────────────────────────────
+# OS / Editor
+# ──────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
